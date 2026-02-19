@@ -32,11 +32,11 @@ export default function Users() {
       <div className="flex items-center justify-between">
         <h2 className="text-xl font-semibold text-gray-900 dark:text-gray-100">Users</h2>
         <div className="text-sm text-gray-600 dark:text-gray-300">
-          Total: <span className="font-semibold">{usersList?.length}</span>
+          {/* Total: <span className="font-semibold">{usersList}</span> */}
         </div>
       </div>
 
-      <Table columns={columns} rows={usersList} />
+      {usersList?.content?.length > 0 && <Table columns={columns} rows={usersList?.content} />}
 
        
     </div>
